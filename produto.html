@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rastreamento em Tempo Real | LogSystem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Log<span>System</span></a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produto.html" class="ativo">Rastreamento & Produtos</a></li>
+                <li><a href="login.html">Acessar Conta</a></li>
+                <li><a href="new.html">Cadastrar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Acompanhamento de Entrega em Tempo Real</h1>
+        <p style="margin-bottom: 1.5rem;">Visualização ao vivo do trajeto entre a Central LogSystem e o endereço de destino.</p>
+
+        <!-- Painel Principal: Detalhes do Pedido + Mapa Estilo Google Maps -->
+        <section class="painel-rastreio">
+            <article class="info-entrega">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <h2>Pedido #LOG-9482</h2>
+                    <span class="status-ativo">Em Rota de Entrega</span>
+                </div>
+
+                <ul>
+                    <li>
+                        <strong>Cliente Destinatário:</strong>
+                        <span>Mariana Silva Oliveira</span>
+                    </li>
+                    <li>
+                        <strong>Data da Compra:</strong>
+                        <span>14/11/2026 às 14:32</span>
+                    </li>
+                    <li>
+                        <strong>Previsão de Chegada:</strong>
+                        <span>16/11/2026 até as 18:00</span>
+                    </li>
+                    <li>
+                        <strong>Condutor do Veículo:</strong>
+                        <span>Carlos Eduardo Mendes (Fiorino - Placa BRA-4E21)</span>
+                    </li>
+                    <li>
+                        <strong>Produto:</strong>
+                        <span>Monitor Ultrawide 29" IPS</span>
+                    </li>
+                    <li>
+                        <strong>Características:</strong>
+                        <span>Caixa Frágil • 5,4 kg • 72x35x18 cm</span>
+                    </li>
+                    <li>
+                        <strong>Localização Atual:</strong>
+                        <span>Av. Paulista, 1578 - Bela Vista (A 3,2 km do destino)</span>
+                    </li>
+                </ul>
+            </article>
+
+            <!-- Mapa Incorporado Estilo Google Maps -->
+            <div class="mapa-container">
+                <iframe 
+                    title="Localização do Produto em Tempo Real"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=-46.6625%2C-23.5665%2C-46.6450%2C-23.5550&layer=mapnik&marker=-23.5614%2C-46.6559" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </section>
+
+        <!-- Listagem Detalhada dos Produtos e Histórico de Envios -->
+        <section>
+            <h2 style="margin-bottom: 1rem;">Histórico de Produtos e Serviços Logísticos</h2>
+            <div class="tabela-responsiva">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Produto e Características</th>
+                            <th>Cliente</th>
+                            <th>Data Compra</th>
+                            <th>Previsão Chegada</th>
+                            <th>Condutor Responsável</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>#LOG-9482</strong></td>
+                            <td>Monitor Ultrawide 29" (5,4 kg - Frágil)</td>
+                            <td>Mariana Silva Oliveira</td>
+                            <td>14/11/2026</td>
+                            <td>16/11/2026</td>
+                            <td>Carlos Eduardo Mendes</td>
+                            <td><span class="status-ativo">Em Trânsito</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>#LOG-9410</strong></td>
+                            <td>Teclado Mecânico RGB (1,1 kg - Caixa P)</td>
+                            <td>Mariana Silva Oliveira</td>
+                            <td>02/11/2026</td>
+                            <td>04/11/2026</td>
+                            <td>Fernanda Costa Lima</td>
+                            <td>Entregue</td>
+                        </tr>
+                        <tr>
+                            <td><strong>#LOG-9355</strong></td>
+                            <td>Cadeira Ergonômica Office (18,5 kg - Volume G)</td>
+                            <td>Roberto Almeida Santos</td>
+                            <td>28/10/2026</td>
+                            <td>01/11/2026</td>
+                            <td>Marcos Vinícius Souza</td>
+                            <td>Entregue</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 LogSystem Logística e Tecnologia Ltda. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
